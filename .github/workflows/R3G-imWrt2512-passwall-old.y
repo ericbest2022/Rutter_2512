@@ -8,7 +8,7 @@
 # Description: Build OpenWrt using GitHub Actions
 #
 
-name: R3G-imWrt2512VPN
+name: R3G-imWrt2512V-passwall
 
 permissions: write-all
 #开启写权限，防止无法上传到release
